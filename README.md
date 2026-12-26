@@ -1,16 +1,23 @@
-## Hi there 👋
+# Abhiroop Datta
 
-<!--
-**Archik2025/Archik2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI tools for teams that run APIs. Each one does a narrow job, connects to the assistant you already use, and checks the AI's work with ordinary code.
 
-Here are some ideas to get you started:
+## API Support Triage
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**The reply to "your API is broken" is already in your Gmail drafts, with the real reason in it.** It reads the support email, your API docs and that customer's logs, and never sends anything itself.
+
+[![A customer email next to the drafted reply](images/triage-1-reply-in-drafts.png)](https://github.com/Archik2025/api-support-triage)
+
+[See the project](https://github.com/Archik2025/api-support-triage) · Python, MCP, Claude · Working proof of concept, tested on invented data
+
+## agentcheck
+
+**Find out if AI agents can use your API.** Drop in your OpenAPI file and see what confuses agents, with a fix for each problem. It runs in your browser, so the file is never uploaded.
+
+[![The scan result for a large public API](images/agentcheck-2-result.png)](https://archik2025.github.io/agentcheck/)
+
+[Try it in your browser](https://archik2025.github.io/agentcheck/) · [See the project](https://github.com/Archik2025/agentcheck) · Python, OpenAPI, Claude Code · Free and open source
+
+---
+
+More pictures and short descriptions of each project: [projects.md](projects.md)
