@@ -18,6 +18,12 @@ I build practical AI tools for teams that run APIs. Each one does a narrow job, 
 
 [Try it in your browser](https://archik2025.github.io/agentcheck/) · [See the project](https://github.com/Archik2025/agentcheck) · Python, OpenAPI, Claude Code · Free and open source
 
+## Hearth
+
+**Know what is in your kitchen without typing it all in.** A shared household pantry and shopping list, with recipes and an importer for Swiggy order emails.
+
+[See the project](https://github.com/Archik2025/hearth-household-assistant) · JavaScript, Supabase · Free and open source, in development
+
 ---
 
 More pictures and short descriptions of each project: [projects.md](projects.md)
